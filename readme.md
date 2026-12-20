@@ -100,6 +100,7 @@ apps = ![Dollar][mon]. If an app dosen't have either icon then it should be cons
 - [Harmony](http://getharmony.xyz/) - Music player for Spotify, SoundCloud, Google Play and your local files. ![Dollar][mon]
 - [Idagio](https://www.idagio.com/us/) - Classical Music Streaming.
 - [Mous](https://github.com/bsdelf/mous) - Powerful audio player & converter for FreeBSD/Linux/macOS. ![Open Source][oss]
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Sonos](https://www.sonos.com) - Wireless Home Sound System.
 - [Soundcleod](https://soundcleod.com/) - SoundCloud for macOS. ![Open Source][oss]
 - [Swinsian](https://swinsian.com/) - The Advanced Music Player for Mac. ![Dollar][mon]
